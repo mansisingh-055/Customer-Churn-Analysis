@@ -130,12 +130,7 @@ This project is licensed under the **MIT License** – see the [LICENSE](LICENSE
 ---
 
 ## 📬 **Contact & Acknowledgments**
-**👨‍💻 Author:** [Ankit Rakholia](https://www.linkedin.com/in/ankit-rakholia)  
-📧 **Email:** ankit.rakholia@hotmail.com  
-💼 **Portfolio:** [ankit-rakholia.vercel.app](https://ankit-rakholia.vercel.app)  
+**👨‍💻 Author:** [Mansi Singh]([https://www.linkedin.com/in/ankit-rakholia](https://www.linkedin.com/in/mansi-singh-0451461b6/))  
+📧 **Email:** mansi654646@gmail.com 
 
 If you found this project useful, ⭐️ star the repository and share it with others!
-
----
-
-This README will make your project **professional, easy to understand, and well-documented** for recruiters and contributors. 🚀 Let me know if you need any changes!
